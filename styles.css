@@ -1,0 +1,140 @@
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+background: linear-gradient(to bottom right, #f0f4ff, #fafafa);
+color: #333;
+}
+.hero {
+text-align: center;
+padding: 2rem;
+background: #eef2ff;
+}
+
+
+.hero h1 {
+font-size: 2.5rem;
+color: #4f46e5;
+}
+
+
+.hero p {
+max-width: 600px;
+margin: 1rem auto;
+color: #555;
+}
+
+.features {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 1rem;
+padding: 2rem;
+max-width: 1000px;
+margin: auto;
+}
+
+.card {
+background: #fff;
+padding: 1.5rem;
+border-radius: 1rem;
+box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+
+.card h3 {
+color: #4f46e5;
+}
+
+
+
+.savings {
+text-align: center;
+padding: 2rem;
+}
+
+
+.savings h2 {
+font-size: 2rem;
+color: #4f46e5;
+}
+
+.grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+gap: 1rem;
+margin-top: 1rem;
+}
+
+.saving-card span {
+font-size: 2rem;
+}
+
+
+.saving-card h4 {
+margin: 0.5rem 0;
+color: #333;
+}
+
+
+.saving-card p {
+font-weight: bold;
+color: #4f46e5;
+}
+
+
+.cta {
+text-align: center;
+background: #4f46e5;
+color: white;
+padding: 2rem;
+border-radius: 1rem;
+margin: 2rem;
+}
+
+
+.cta h2 {
+margin-bottom: 0.5rem;
+}
+
+
+.cta form {
+display: flex;
+justify-content: center;
+margin-top: 1rem;
+}
+
+
+.cta input {
+padding: 0.5rem 1rem;
+border: none;
+border-radius: 0.5rem;
+margin-right: 0.5rem;
+}
+
+
+.cta button {
+background: #9333ea;
+border: none;
+padding: 0.5rem 1rem;
+border-radius: 0.5rem;
+color: white;
+cursor: pointer;
+}
+
+
+.cta button:hover {
+background: #7e22ce;
+}
+
+
+#message {
+margin-top: 1rem;
+font-weight: bold;
+}
+
+.footer {
+text-align: center;
+padding: 1rem;
+background: #111827;
+color: #f9fafb;
+font-size: 0.9rem;
+}
